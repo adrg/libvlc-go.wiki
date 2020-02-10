@@ -2,15 +2,15 @@ The easiest way to install libVLC on Windows (which does not require building it
 
 ![libVLC NuGet package](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/libvlc_install_step1.png)
 
-The package is basically a ZIP file, so it can be opened with any archive manager.
+The downloaded package is basically a ZIP file, so it can be opened with any archive manager.
 
 ![libVLC NuGet package structure](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/libvlc_install_step2.png)
 
-The `build` directory contains the SDK files, pre-built for 32 and 64 bit versions of Windows.
+The `build` directory contains the SDK files, prebuilt for 32 and 64 bit versions of Windows.
 
 ![libVLC NuGet package build directory](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/libvlc_install_step3.png)
 
-Extract the appropriate directory (most likely `x64`) in a location of your choice. In this example, the directory is extracted to `C:\libvlc`. The contents of the extracted directory should be:
+Extract the appropriate directory (most likely `x64`) to a location of your choice. In this example, the directory is extracted to `C:\libvlc`. The contents of the extracted directory should be:
 
 ![libvlc directory](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/libvlc_install_step4.png)
 
