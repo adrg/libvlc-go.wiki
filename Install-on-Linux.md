@@ -1,9 +1,10 @@
 ## Debian based distributions
 
-On Debian based distributions (Debian, Ubuntu, Linux Mint etc.), `libvlc-dev` can be installed using APT.
+On Debian based distributions (Debian, Ubuntu, Linux Mint etc.), all dependencies can be installed using APT.
 
 ```
 sudo apt-get install libvlc-dev
+sudo apt-get install vlc-plugin-base
 ```
 
 ## Fedora
