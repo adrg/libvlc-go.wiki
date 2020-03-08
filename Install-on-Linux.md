@@ -14,6 +14,12 @@ If you encounter any issues with the video or audio playback, try installing the
 sudo apt-get install vlc
 ```
 
+If you need screen recording capabilities, install the `vlc-plugin-access-extra` package.
+
+```bash
+sudo apt-get install vlc-plugin-access-extra
+```
+
 ## Fedora
 
 Download latest `rpmfusion-free-release-stable` RPM from [http://download1.rpmfusion.org/free/fedora](http://download1.rpmfusion.org/free/fedora).
