@@ -1,0 +1,79 @@
+# Build on Linux
+
+#### Install libVLC.
+
+See installation instructions at https://github.com/adrg/libvlc-go/wiki/Install-on-Linux.
+
+#### Install GTK 3.
+
+See installation instructions at https://github.com/gotk3/gotk3/wiki/Installing-on-Linux.
+
+#### Download and run example.
+
+```bash
+go get
+go build
+```
+
+# Build on Windows
+
+#### Install libVLC.
+
+See installation instructions at https://github.com/adrg/libvlc-go/wiki/Install-on-Windows.
+
+#### Install GTK 3.
+
+1. Download and install [MSYS2 package manager](https://www.msys2.org) to the default location.
+
+![MSYS2 package manager download](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk3-examples-wiki/msys0.jpg)
+
+2. Open `MSYS` shell and install [mingw-w64](https://mingw-w64.org/doku.php), [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config) and [GTK 3](https://www.gtk.org).
+
+```bash
+pacman --noconfirm --needed -Sy bash pacman pacman-mirrors
+pacman --noconfirm -Su
+pacman --noconfirm -S mingw-w64-x86_64-gcc mingw64/mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gtk3
+
+bash -c "sed -i -e 's/-Wl,-luuid/-luuid/g' C:/msys64/mingw64/lib/pkgconfig/gdk-3.0.pc"
+```
+
+![MSYS2 install dependencies](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk3-examples-wiki/msys1.jpg)
+
+3. Optionally, install [Glade](https://glade.gnome.org).
+```bash
+pacman -S mingw-w64-x86_64-glade
+```
+
+4. Add `MSYS2` binary paths to your `PATH` environment variable.
+```batch
+C:\msys64\mingw64\bin
+C:\msys64\usr\bin
+```
+
+![Add mingw-w64 to PATH environment variable](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk3-examples-wiki/gtk-env.jpg)
+
+See full installation instructions at https://github.com/gotk3/gotk3/wiki/Installing-on-Windows.
+
+#### Download and run example in `CMD`.
+
+```batch
+go get
+set CGO_LDFLAGS=-L{your-libvlc-sdk-path}
+set CGO_CFLAGS=-I{your-libvlc-sdk-path}\include
+go build
+```
+
+# Build on macOS
+
+#### Install libVLC.
+
+#### Install GTK 3.
+
+See installation instructions at https://github.com/gotk3/gotk3/wiki/Installing-on-macOS.
+
+#### Download and run example.
+
+```bash
+go get
+go build
+```
