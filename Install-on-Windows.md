@@ -18,7 +18,7 @@ Before building your project, set the `CGO_LDFLAGS` and the `CGO_CFLAGS` environ
 
 ```batch
 set CGO_LDFLAGS=-L{your-sdk-path}
-set CGO_CFLAGS=-I{your-sdk-path\include}
+set CGO_CFLAGS=-I{your-sdk-path}\include
 ```
 
 In this example, the location of the SDK files is `C:\libvlc`.
