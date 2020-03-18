@@ -53,7 +53,7 @@ C:\msys64\mingw64\bin
 C:\msys64\usr\bin
 ```
 
-![Add MSYS2 to PATH environment variable](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk2-examples-wiki/gtk-env.jpg)
+![Add MSYS2 binary paths to PATH environment variable](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk2-examples-wiki/gtk-env.jpg)
 
 #### Download and run example in `CMD`.
 
