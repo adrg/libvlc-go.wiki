@@ -56,7 +56,7 @@ C:\msys64\mingw64\bin
 C:\msys64\usr\bin
 ```
 
-![Add mingw-w64 to PATH environment variable](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk3-examples-wiki/gtk-env.jpg)
+![Add MSYS2 binary paths to PATH environment variable](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk3-examples-wiki/gtk-env.jpg)
 
 See full installation instructions at https://github.com/gotk3/gotk3/wiki/Installing-on-Windows.
 
