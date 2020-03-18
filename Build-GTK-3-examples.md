@@ -1,14 +1,14 @@
 # Build on Linux
 
-#### Install libVLC.
+#### Install libVLC
 
 See installation instructions at https://github.com/adrg/libvlc-go/wiki/Install-on-Linux.
 
-#### Install GTK 3.
+#### Install GTK 3
 
 See installation instructions at https://github.com/gotk3/gotk3/wiki/Installing-on-Linux.
 
-#### Download and run example.
+#### Download and run example
 
 ```bash
 go get
@@ -17,11 +17,11 @@ go build
 
 # Build on Windows
 
-#### Install libVLC.
+#### Install libVLC
 
 See installation instructions at https://github.com/adrg/libvlc-go/wiki/Install-on-Windows.
 
-#### Install GTK 3.
+#### Install GTK 3
 
 Download and install [MSYS2 package manager](https://www.msys2.org) to the default location.
 
@@ -60,7 +60,7 @@ C:\msys64\usr\bin
 
 See full installation instructions at https://github.com/gotk3/gotk3/wiki/Installing-on-Windows.
 
-#### Download and run example in `CMD`.
+#### Download and run example in `CMD`
 
 ```batch
 go get
@@ -74,13 +74,13 @@ In this example, the location of the SDK files is `C:\libvlc`.
 
 # Build on macOS
 
-#### Install libVLC.
+#### Install libVLC
 
-#### Install GTK 3.
+#### Install GTK 3
 
 See installation instructions at https://github.com/gotk3/gotk3/wiki/Installing-on-macOS.
 
-#### Download and run example.
+#### Download and run example
 
 ```bash
 go get
