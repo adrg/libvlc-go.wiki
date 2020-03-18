@@ -69,6 +69,9 @@ set CGO_CFLAGS=-I{your-libvlc-sdk-path}\include
 go build
 ```
 
+In this example, the location of the SDK files is `C:\libvlc`.
+![Set environment variables](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/libvlc-windows-install-wiki/step5.png)
+
 # Build on macOS
 
 #### Install libVLC.
