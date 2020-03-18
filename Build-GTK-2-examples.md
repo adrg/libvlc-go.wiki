@@ -55,8 +55,6 @@ C:\msys64\usr\bin
 
 ![Add MSYS2 to PATH environment variable](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk2-examples-wiki/gtk-env.jpg)
 
-See full installation instructions at https://github.com/gotk3/gotk3/wiki/Installing-on-Windows.
-
 #### Download and run example in `CMD`.
 
 ```batch
