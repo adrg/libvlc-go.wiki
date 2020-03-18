@@ -33,19 +33,24 @@ See installation instructions at https://github.com/adrg/libvlc-go/wiki/Install-
 pacman --noconfirm --needed -Sy bash pacman pacman-mirrors
 pacman --noconfirm -Su
 pacman --noconfirm -S mingw-w64-x86_64-gcc mingw64/mingw-w64-x86_64-pkg-config mingw-w64-x86_64-gtk3
-
-bash -c "sed -i -e 's/-Wl,-luuid/-luuid/g' C:/msys64/mingw64/lib/pkgconfig/gdk-3.0.pc"
 ```
 
 ![MSYS2 install dependencies](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk3-examples-wiki/msys1.jpg)
 
-3. Optionally, install [Glade](https://glade.gnome.org), a GUI designer for GTK interfaces. It exports XML files which can be imported in your code by using a [GTK builder](https://godoc.org/github.com/gotk3/gotk3/gtk#Builder) instance.
+3. Apply a workaround for a bug that is currently present in the `GDK` package config file. This is a no-op if the bug has been fixed already.
+```bash
+bash -c "sed -i -e 's/-Wl,-luuid/-luuid/g' C:/msys64/mingw64/lib/pkgconfig/gdk-3.0.pc"
+```
+
+![MSYS2 GDK workaround](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk3-examples-wiki/msys2.jpg)
+
+4. Optionally, install [Glade](https://glade.gnome.org), a GUI designer for GTK interfaces. It exports XML files which can be imported in your code by using a [GTK builder](https://godoc.org/github.com/gotk3/gotk3/gtk#Builder) instance.
 
 ```bash
 pacman -S mingw-w64-x86_64-glade
 ```
 
-4. Add `MSYS2` binary paths to your `PATH` environment variable.
+5. Add `MSYS2` binary paths to your `PATH` environment variable.
 ```batch
 C:\msys64\mingw64\bin
 C:\msys64\usr\bin
