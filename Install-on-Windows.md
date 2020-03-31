@@ -1,3 +1,9 @@
+### Install MinGW toolchain
+
+See installation instructions at https://github.com/adrg/libvlc-go/wiki/Install-MinGW-toolchain.
+
+### Install libVLC SDK
+
 The easiest way to install libVLC on Windows (which does not require building it from source) is to download the latest version of the [VideoLAN.LibVLC.Windows](https://www.nuget.org/packages/VideoLAN.LibVLC.Windows) NuGet package.
 
 ![libVLC NuGet package](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/libvlc-windows-install-wiki/step1.png)
