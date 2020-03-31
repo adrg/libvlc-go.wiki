@@ -29,7 +29,7 @@ Download and install [MSYS2 package manager](https://www.msys2.org) to the defau
 
 ![MSYS2 package manager download](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/gtk2-examples-wiki/msys0.jpg)
 
-Open `MSYS` shell and install [mingw-w64](https://mingw-w64.org/doku.php), [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config) and [GTK 2](https://www.gtk.org).
+Open `MSYS` shell and install [MinGW-W64](https://mingw-w64.org/doku.php), [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config) and [GTK 2](https://www.gtk.org).
 
 ```bash
 pacman --noconfirm --needed -Sy bash pacman pacman-mirrors
