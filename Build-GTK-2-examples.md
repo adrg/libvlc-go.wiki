@@ -66,3 +66,20 @@ go build
 
 In this example, the location of the `libVLC` SDK files is `C:\libvlc`.
 ![Set environment variables](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/libvlc-windows-install-wiki/step5.png)
+
+# Build on macOS
+
+#### Install libVLC
+
+See installation instructions at https://github.com/adrg/libvlc-go/wiki/Install-on-macOS.
+
+#### Install GTK 2
+
+See installation instructions at https://github.com/mattn/go-gtk.
+
+#### Download and run example
+
+```bash
+go get
+go build
+```
