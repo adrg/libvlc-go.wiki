@@ -76,6 +76,8 @@ In this example, the location of the `libVLC` SDK files is `C:\libvlc`.
 
 #### Install libVLC
 
+See installation instructions at https://github.com/adrg/libvlc-go/wiki/Install-on-macOS.
+
 #### Install GTK 3
 
 See installation instructions at https://github.com/gotk3/gotk3/wiki/Installing-on-macOS.
