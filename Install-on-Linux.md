@@ -2,7 +2,7 @@
 
 On Debian based distributions (Debian, Ubuntu, Linux Mint etc.), all dependencies can be installed using APT.
 
-```
+```bash
 sudo apt-get install libvlc-dev
 sudo apt-get install vlc-plugin-base
 sudo apt-get install vlc-plugin-video-output
