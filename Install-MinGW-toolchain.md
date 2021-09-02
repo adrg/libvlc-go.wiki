@@ -1,6 +1,6 @@
 ## Install pre-built binaries
 
-Download and run [MinGW-W64](https://mingw-w64.org/doku.php/download/mingw-builds) installer.
+Download and run [MinGW-W64](https://www.mingw-w64.org/downloads/#mingw-builds) installer.
 Make sure to select the correct architecture.
 
 ![MinGW-W64 install](https://raw.githubusercontent.com/adrg/adrg.github.io/master/assets/projects/libvlc-go/mingw-windows-install/mingw64-install.jpg)
