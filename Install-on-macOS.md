@@ -5,19 +5,19 @@
 sudo xcode-select --install
 ```
 
-2. Download and install MacPorts for your operating system version from https://www.macports.org/install.php.
+2. Download and install [MacPorts](https://www.macports.org) for your operating system version from https://www.macports.org/install.php.
 
-3. Install the [VLC](https://ports.macports.org/port/VLC) port.
+3. Install [VLC ](https://ports.macports.org/port/VLC) port.
 ```bash
 sudo port install VLC
 ```
 
-4. Check the location of the VLC port installation files.
+4. Find the [VLC ](https://ports.macports.org/port/VLC) port installation directory.
 ```bash
 port contents vlc
 ```
 
-For the rest of this guide, the installation directory is considered to be `/Applications/MacPorts/VLC.app/Contents/MacOS`.
+For the rest of this guide, the root installation directory is considered to be `/Applications/MacPorts/VLC.app/Contents/MacOS`. If the location of your installation directory is different, use that for the following steps.
 
 5. Create symbolic links to the development files in standard locations.
 ```bash
