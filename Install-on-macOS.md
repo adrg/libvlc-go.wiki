@@ -22,8 +22,8 @@ If the location of your installation directory is different, use that for the fo
 
 5. Create symbolic links to the development files in standard locations.
 ```bash
-ln -s /Applications/MacPorts/VLC.app/Contents/MacOS/include/vlc /usr/local/include/
-ln -s /Applications/MacPorts/VLC.app/Contents/MacOS/lib/* /usr/local/lib/
+sudo ln -s /Applications/MacPorts/VLC.app/Contents/MacOS/include/vlc /usr/local/include/
+sudo ln -s /Applications/MacPorts/VLC.app/Contents/MacOS/lib/* /usr/local/lib/
 ```
 
 6. Set the `VLC_PLUGIN_PATH` environment variable.
