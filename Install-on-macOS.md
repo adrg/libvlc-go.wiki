@@ -12,7 +12,7 @@ sudo xcode-select --install
 sudo port install VLC
 ```
 
-4. Find the [VLC ](https://ports.macports.org/port/VLC) port installation directory.
+4. Find [VLC ](https://ports.macports.org/port/VLC) port installation directory.
 ```bash
 port contents vlc
 ```
