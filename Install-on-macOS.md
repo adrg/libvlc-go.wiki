@@ -17,7 +17,8 @@ sudo port install VLC
 port contents vlc
 ```
 
-For the rest of this guide, the installation directory is considered to be `/Applications/MacPorts/VLC.app/Contents/MacOS`. If the location of your installation directory is different, use that for the following steps.
+For the rest of this guide, the installation directory is considered to be `/Applications/MacPorts/VLC.app/Contents/MacOS`. 
+If the location of your installation directory is different, use that for the following steps.
 
 5. Create symbolic links to the development files in standard locations.
 ```bash
