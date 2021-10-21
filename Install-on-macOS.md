@@ -30,7 +30,7 @@ ln -s /Applications/MacPorts/VLC.app/Contents/MacOS/lib/* /usr/local/lib/
 export VLC_PLUGIN_PATH="/Applications/MacPorts/VLC.app/Contents/MacOS"
 ```
 
-In order to permanently set the `VLC_PLUGIN_PATH` environment variable, add the command above to `~/.profile`, `~/.bash_profile` or `~/.bashrc`.
+In order to permanently set the `VLC_PLUGIN_PATH` environment variable, add the command above to `~/.profile`, `~/.bash_profile` or `~/.bashrc`. Please open a new terminal window in order for the change to take effect.
 
 #### Build VLC from source
 
