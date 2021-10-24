@@ -49,6 +49,6 @@ rpm -Uvh nux-dextop-release*rpm
 yum install vlc-devel
 ```
 
-### Other RPM based distributions
+## Other RPM based distributions
 
 Search for the `vlc-devel` package on [pkgs.org](https://pkgs.org/search/?q=vlc-devel). Select the newest `vlc-devel` package version available for your operating system. Installation instructions should be available on the package web page.
