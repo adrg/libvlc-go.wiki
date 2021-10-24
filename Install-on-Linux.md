@@ -32,6 +32,11 @@ rpm -Uvh rpmfusion-free-release-stable*rpm
 dnf install vlc-devel
 ```
 
+## CentOS 8
+```bash
+dnf --enablerepo=raven-multimedia install vlc-devel
+```
+
 ## CentOS 7
 
 Download latest `nux-dextop-release` RPM from [http://li.nux.ro/download/nux/dextop/el7/x86_64](http://li.nux.ro/download/nux/dextop/el7/x86_64).
