@@ -20,7 +20,9 @@ If you need screen recording capabilities, install the `vlc-plugin-access-extra`
 sudo apt-get install vlc-plugin-access-extra
 ```
 
-## Fedora
+## RPM based distributions
+
+### Fedora
 
 Download latest `rpmfusion-free-release-stable` RPM from [http://download1.rpmfusion.org/free/fedora](http://download1.rpmfusion.org/free/fedora).
 
@@ -32,12 +34,12 @@ rpm -Uvh rpmfusion-free-release-stable*rpm
 dnf install vlc-devel
 ```
 
-## CentOS 8
+### CentOS 8
 ```bash
 dnf --enablerepo=raven-multimedia install vlc-devel
 ```
 
-## CentOS 7
+### CentOS 7
 
 Download latest `nux-dextop-release` RPM from [http://li.nux.ro/download/nux/dextop/el7/x86_64](http://li.nux.ro/download/nux/dextop/el7/x86_64).
 
@@ -49,6 +51,6 @@ rpm -Uvh nux-dextop-release*rpm
 yum install vlc-devel
 ```
 
-## Other RPM based distributions
+### Other distributions
 
 Search for the `vlc-devel` package on [pkgs.org](https://pkgs.org/search/?q=vlc-devel). Select the newest `vlc-devel` package version available for your operating system. Installation instructions should be available on the package web page.
