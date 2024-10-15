@@ -24,7 +24,6 @@ If the location of your installation directory is different, use that for the fo
 ```bash
 sudo ln -s /Applications/MacPorts/VLC.app/Contents/MacOS/include/vlc /usr/local/include/
 sudo ln -s /Applications/MacPorts/VLC.app/Contents/MacOS/lib/* /usr/local/lib/
-sudo ldconfig
 ```
 
 6. Set the `VLC_PLUGIN_PATH` environment variable.
